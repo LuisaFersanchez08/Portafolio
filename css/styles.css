@@ -293,6 +293,7 @@ h1, h2 {
     box-shadow: 0 12px 26px rgba(74, 37, 56, 0.25);
     transform: rotate(3deg);
     transition: transform 0.3s ease;
+    animation: flotar 2.5s ease-in-out infinite;
 }
 
 .navier:hover {
